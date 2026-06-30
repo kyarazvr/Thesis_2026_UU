@@ -3,6 +3,8 @@
 MSc thesis — Applied Data Science, Utrecht University  
 Forecasting daily NS train punctuality (% travelers within 3 min) using Random Forest, XGBoost, and Ridge Regression.
 
+* Data is excluded in this repo for data privacy *
+
 ---
 
 ## Run order
