@@ -1,0 +1,21 @@
+# Data
+*.csv
+*.xlsx
+*.pdf
+!Afstandstabel.csv
+!Dienstregelpunten.csv
+!SD\ weken\ 2025.xlsx
+\archive_cleaned
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# OS
+.DS_Store
+
+
+# Large files (over 100MB)
+*.zip
